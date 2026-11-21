@@ -4,7 +4,7 @@
     "live_ai_scoring_missing"
   ],
   "warnings": [],
-  "report_age_hours": 0.17,
+  "report_age_hours": 0.15,
   "source_exit_codes": {
     "lis_pendens": 0,
     "wills": 0,
@@ -12,11 +12,11 @@
     "tax_delinquent": 0
   },
   "summary": {
-    "input_candidates": 592,
-    "parcel_verified": 592,
-    "parcel_live_verified": 197,
-    "parcel_cache_verified": 395,
-    "pva_owner_verified": 591,
+    "input_candidates": 491,
+    "parcel_verified": 491,
+    "parcel_live_verified": 160,
+    "parcel_cache_verified": 331,
+    "pva_owner_verified": 490,
     "eligible_sfr": 0,
     "eligible_land": 0,
     "ai_scoring_status": null
