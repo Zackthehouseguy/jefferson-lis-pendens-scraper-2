@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-27T15:52:34.403869-05:00",
+  "updated_at": "2026-11-28T14:41:59.751619-05:00",
   "parcels": {
     "000200440000": {
       "lojic_parcel_verified": true,
@@ -135,7 +135,7 @@
       "lot_sqft": 5390.3,
       "lot_acres": 0.1237,
       "landuse_name": "SINGLE FAMILY",
-      "cached_at": "2026-11-20T14:43:47.753060-05:00"
+      "cached_at": "2026-11-28T14:40:29.140952-05:00"
     },
     "001A00810000": {
       "lojic_parcel_verified": true,
@@ -216,7 +216,7 @@
       "lot_sqft": 7504.8,
       "lot_acres": 0.1723,
       "landuse_name": "SINGLE FAMILY",
-      "cached_at": "2026-11-20T14:48:47.319758-05:00"
+      "cached_at": "2026-11-28T14:39:40.261530-05:00"
     },
     "001A01200000": {
       "lojic_parcel_verified": true,
