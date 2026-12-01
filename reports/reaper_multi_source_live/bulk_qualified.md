@@ -1,6 +1,6 @@
 # Reaper Bulk Qualification
 
-Generated: 2026-11-29T15:01:31.363846-05:00
+Generated: 2026-11-30T20:18:34.147237-05:00
 Input candidates: 0
 Eligible SFR: 0
 Eligible land: 0
