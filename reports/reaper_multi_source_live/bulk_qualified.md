@@ -1,10 +1,10 @@
 # Reaper Bulk Qualification
 
-Generated: 2026-11-30T20:18:34.147237-05:00
-Input candidates: 0
+Generated: 2026-12-02T05:20:56.165039-05:00
+Input candidates: 162
 Eligible SFR: 0
 Eligible land: 0
-AI scoring status: LIVE
+AI scoring status: PRE-AI QUALIFICATION ONLY
 Market-status screening: disabled (not an eligibility gate)
 
 ## Eligible SFR
@@ -12,5 +12,3 @@ Market-status screening: disabled (not an eligibility gate)
 
 ## Eligible Land
 
-
-Saturation method: PUBLIC_SOURCE_EXPOSURE_HEURISTIC_V2 — not observed competition
