@@ -6,7 +6,7 @@
   "warnings": [
     "lojic_live_unavailable_using_verified_cache"
   ],
-  "report_age_hours": 0.1,
+  "report_age_hours": 0.04,
   "source_exit_codes": {
     "lis_pendens": 0,
     "wills": 0,
@@ -14,11 +14,11 @@
     "tax_delinquent": 0
   },
   "summary": {
-    "input_candidates": 362,
-    "parcel_verified": 361,
+    "input_candidates": 145,
+    "parcel_verified": 145,
     "parcel_live_verified": 0,
-    "parcel_cache_verified": 361,
-    "pva_owner_verified": 361,
+    "parcel_cache_verified": 145,
+    "pva_owner_verified": 145,
     "eligible_sfr": 0,
     "eligible_land": 0,
     "ai_scoring_status": null
