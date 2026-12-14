@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T23:09:31.183029-05:00",
+  "updated_at": "2026-12-13T22:32:37.128504-05:00",
   "parcels": {
     "000200440000": {
       "lojic_parcel_verified": true,
@@ -819,7 +819,7 @@
       "lot_sqft": 3094.1,
       "lot_acres": 0.071,
       "landuse_name": "RIGHT-OF-WAY",
-      "cached_at": "2026-12-05T15:03:10.707406-05:00"
+      "cached_at": "2026-12-13T22:30:11.375105-05:00"
     },
     "001D01040000": {
       "lojic_parcel_verified": true,
@@ -12546,7 +12546,7 @@
       "lot_sqft": 439711.2,
       "lot_acres": 10.0944,
       "landuse_name": "RIGHT-OF-WAY",
-      "cached_at": "2026-12-05T15:03:41.116964-05:00"
+      "cached_at": "2026-12-13T22:31:16.752209-05:00"
     },
     "013C02250000": {
       "lojic_parcel_verified": true,
@@ -13653,7 +13653,7 @@
       "lot_sqft": 7814.9,
       "lot_acres": 0.1794,
       "landuse_name": "SINGLE FAMILY",
-      "cached_at": "2026-12-05T15:06:10.191351-05:00"
+      "cached_at": "2026-12-13T22:32:20.755992-05:00"
     },
     "019G01630000": {
       "lojic_parcel_verified": true,
@@ -20151,7 +20151,7 @@
       "lot_sqft": 3881.4,
       "lot_acres": 0.0891,
       "landuse_name": "SINGLE FAMILY",
-      "cached_at": "2026-12-05T15:02:24.536242-05:00"
+      "cached_at": "2026-12-13T22:31:46.208813-05:00"
     },
     "038J00080000": {
       "lojic_parcel_verified": true,
@@ -20178,7 +20178,7 @@
       "lot_sqft": 3945.4,
       "lot_acres": 0.0906,
       "landuse_name": "SINGLE FAMILY",
-      "cached_at": "2026-12-05T15:04:22.913606-05:00"
+      "cached_at": "2026-12-13T22:31:09.625009-05:00"
     },
     "038J00280000": {
       "lojic_parcel_verified": true,
@@ -24246,7 +24246,7 @@
       "lot_sqft": 5206.2,
       "lot_acres": 0.1195,
       "landuse_name": "SINGLE FAMILY",
-      "cached_at": "2026-12-05T14:59:46.082877-05:00"
+      "cached_at": "2026-12-13T22:27:08.584217-05:00"
     },
     "042C00960000": {
       "lojic_parcel_verified": true,
