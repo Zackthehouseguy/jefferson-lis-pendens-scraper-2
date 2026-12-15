@@ -1,10 +1,8 @@
 {
-  "status": "BLOCKED",
-  "blockers": [
-    "live_ai_scoring_missing"
-  ],
+  "status": "PASS",
+  "blockers": [],
   "warnings": [],
-  "report_age_hours": 0.12,
+  "report_age_hours": 0.0,
   "source_exit_codes": {
     "lis_pendens": 0,
     "wills": 0,
@@ -12,13 +10,13 @@
     "tax_delinquent": 0
   },
   "summary": {
-    "input_candidates": 402,
-    "parcel_verified": 402,
-    "parcel_live_verified": 6,
-    "parcel_cache_verified": 396,
-    "pva_owner_verified": 402,
+    "input_candidates": 0,
+    "parcel_verified": 0,
+    "parcel_live_verified": 0,
+    "parcel_cache_verified": 0,
+    "pva_owner_verified": 0,
     "eligible_sfr": 0,
     "eligible_land": 0,
-    "ai_scoring_status": null
+    "ai_scoring_status": "LIVE"
   }
 }
