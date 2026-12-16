@@ -1,7 +1,7 @@
 # Reaper Bulk Qualification
 
-Generated: 2026-12-16T00:41:59.064451-05:00
-Input candidates: 180
+Generated: 2026-12-16T08:33:02.300819-05:00
+Input candidates: 350
 Eligible SFR: 0
 Eligible land: 0
 AI scoring status: PRE-AI QUALIFICATION ONLY
