@@ -1,10 +1,10 @@
 {
-  "status": "BLOCKED",
-  "blockers": [
-    "live_ai_scoring_missing"
+  "status": "DEGRADED",
+  "blockers": [],
+  "warnings": [
+    "lojic_live_unavailable_using_verified_cache"
   ],
-  "warnings": [],
-  "report_age_hours": 0.11,
+  "report_age_hours": 0.0,
   "source_exit_codes": {
     "lis_pendens": 0,
     "wills": 0,
@@ -14,11 +14,11 @@
   "summary": {
     "input_candidates": 350,
     "parcel_verified": 350,
-    "parcel_live_verified": 142,
-    "parcel_cache_verified": 208,
+    "parcel_live_verified": 0,
+    "parcel_cache_verified": 350,
     "pva_owner_verified": 350,
-    "eligible_sfr": 0,
-    "eligible_land": 0,
-    "ai_scoring_status": null
+    "eligible_sfr": 94,
+    "eligible_land": 1,
+    "ai_scoring_status": "LIVE"
   }
 }
