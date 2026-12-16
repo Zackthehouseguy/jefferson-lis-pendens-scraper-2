@@ -866,14 +866,33 @@ def main() -> int:
                 "OPENAI_API_KEY or workflow GITHUB_TOKEN with Copilot Requests access is required for live "
                 "Reaper AI scoring; refusing stale or fixture fallback"
             )
-        classifications = classify_live(
-            targets,
-            model=selected_model,
-            credential=credential,
-            provider=provider,
-            batch_size=max(1, args.batch_size),
-            workers=max(1, args.workers),
-        )
+        try:
+            classifications = classify_live(
+                targets,
+                model=selected_model,
+                credential=credential,
+                provider=provider,
+                batch_size=max(1, args.batch_size),
+                workers=max(1, args.workers),
+            )
+        except RuntimeError:
+            if provider != "OpenAI Responses API" or not github_token:
+                raise
+            print(
+                "[ai] OpenAI Responses API failed; falling back to GitHub Copilot CLI",
+                flush=True,
+            )
+            provider = "GitHub Copilot CLI"
+            credential = github_token
+            selected_model = args.copilot_model
+            classifications = classify_live(
+                targets,
+                model=selected_model,
+                credential=credential,
+                provider=provider,
+                batch_size=max(1, args.batch_size),
+                workers=max(1, args.workers),
+            )
         scoring_status = "LIVE"
     else:
         classifications = {}
