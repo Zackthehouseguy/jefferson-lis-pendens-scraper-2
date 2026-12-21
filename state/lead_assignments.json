@@ -7293,6 +7293,28 @@
       "reactivation_count": 0,
       "parcel_id": "063A00660000",
       "property_address": "1305 LINCOLN AVE, LOUISVILLE, KY 40208"
+    },
+    "JEFFERSON_KY::PARCEL::006A00240000": {
+      "assigned_to": "zack",
+      "lead_type": "house",
+      "status": "active",
+      "first_assigned_at": "2026-12-21T20:56:27.392204+00:00",
+      "last_delivered_at": "2026-12-21T20:56:27.392204+00:00",
+      "last_material_revision": "995bf6662a62651e867ab5cb",
+      "reactivation_count": 0,
+      "parcel_id": "006A00240000",
+      "property_address": "638 S 43RD ST, LOUISVILLE, KY 40211-0000"
+    },
+    "JEFFERSON_KY::PARCEL::090G00470000": {
+      "assigned_to": "zack",
+      "lead_type": "house",
+      "status": "active",
+      "first_assigned_at": "2026-12-21T20:56:27.392204+00:00",
+      "last_delivered_at": "2026-12-21T20:56:27.392204+00:00",
+      "last_material_revision": "cd03d99c2042c73887f0546b",
+      "reactivation_count": 0,
+      "parcel_id": "090G00470000",
+      "property_address": "4411 NANEEN DR, LOUISVILLE, KY 40216"
     }
   }
 }
