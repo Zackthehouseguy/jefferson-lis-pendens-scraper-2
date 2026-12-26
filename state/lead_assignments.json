@@ -8151,6 +8151,83 @@
       "reactivation_count": 0,
       "parcel_id": "051D01480000",
       "property_address": "3377 DEARCY AVE, LOUISVILLE, KY 40215"
+    },
+    "JEFFERSON_KY::PARCEL::009G00360000": {
+      "assigned_to": "zack",
+      "lead_type": "house",
+      "status": "active",
+      "first_assigned_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_delivered_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_material_revision": "eecb49975a1fd28852cf545d",
+      "reactivation_count": 0,
+      "parcel_id": "009G00360000",
+      "property_address": "131 N 43RD ST, LOUISVILLE, KY 40212"
+    },
+    "JEFFERSON_KY::PARCEL::060K00620000": {
+      "assigned_to": "zack",
+      "lead_type": "house",
+      "status": "active",
+      "first_assigned_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_delivered_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_material_revision": "019fe08d017e6f8b64b8f30f",
+      "reactivation_count": 0,
+      "parcel_id": "060K00620000",
+      "property_address": "328 GHEENS AVE, LOUISVILLE, KY 40214"
+    },
+    "JEFFERSON_KY::PARCEL::040H00460000": {
+      "assigned_to": "zack",
+      "lead_type": "house",
+      "status": "active",
+      "first_assigned_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_delivered_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_material_revision": "5b631b2790153dd328119620",
+      "reactivation_count": 0,
+      "parcel_id": "040H00460000",
+      "property_address": "2327 BOLLING AVE, LOUISVILLE, KY 40210"
+    },
+    "JEFFERSON_KY::PARCEL::044A00790000": {
+      "assigned_to": "zack",
+      "lead_type": "house",
+      "status": "active",
+      "first_assigned_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_delivered_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_material_revision": "d53c756b84a76d6f6936a48e",
+      "reactivation_count": 0,
+      "parcel_id": "044A00790000",
+      "property_address": "907 S 47TH ST, LOUISVILLE, KY 40211"
+    },
+    "JEFFERSON_KY::PARCEL::060K00180000": {
+      "assigned_to": "zack",
+      "lead_type": "house",
+      "status": "active",
+      "first_assigned_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_delivered_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_material_revision": "9bdb26fcdee428fcbddcf1f1",
+      "reactivation_count": 0,
+      "parcel_id": "060K00180000",
+      "property_address": "6004 S 3RD ST, LOUISVILLE, KY 40214"
+    },
+    "JEFFERSON_KY::PARCEL::009B01260000": {
+      "assigned_to": "zack",
+      "lead_type": "house",
+      "status": "active",
+      "first_assigned_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_delivered_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_material_revision": "46b2d5e24847e64e87b95f71",
+      "reactivation_count": 0,
+      "parcel_id": "009B01260000",
+      "property_address": "4434 PARKER AVE, LOUISVILLE, KY 40212"
+    },
+    "JEFFERSON_KY::PARCEL::081B00250000": {
+      "assigned_to": "zack",
+      "lead_type": "house",
+      "status": "active",
+      "first_assigned_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_delivered_at": "2026-12-26T17:37:40.600465+00:00",
+      "last_material_revision": "f462b59a54e951e6b0bf77df",
+      "reactivation_count": 0,
+      "parcel_id": "081B00250000",
+      "property_address": "2367 HAWTHORNE AVE, LOUISVILLE, KY 40205"
     }
   }
 }
