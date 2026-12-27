@@ -1,9 +1,7 @@
 {
-  "status": "DEGRADED",
+  "status": "PASS",
   "blockers": [],
-  "warnings": [
-    "lojic_live_unavailable_using_verified_cache"
-  ],
+  "warnings": [],
   "report_age_hours": 0.0,
   "source_exit_codes": {
     "lis_pendens": 0,
@@ -12,12 +10,12 @@
     "tax_delinquent": 0
   },
   "summary": {
-    "input_candidates": 86,
-    "parcel_verified": 86,
+    "input_candidates": 0,
+    "parcel_verified": 0,
     "parcel_live_verified": 0,
-    "parcel_cache_verified": 86,
-    "pva_owner_verified": 86,
-    "eligible_sfr": 7,
+    "parcel_cache_verified": 0,
+    "pva_owner_verified": 0,
+    "eligible_sfr": 0,
     "eligible_land": 0,
     "ai_scoring_status": "LIVE"
   }
