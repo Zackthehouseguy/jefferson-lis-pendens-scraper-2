@@ -1,8 +1,10 @@
 {
-  "status": "PASS",
-  "blockers": [],
+  "status": "BLOCKED",
+  "blockers": [
+    "report_stale:28.9h"
+  ],
   "warnings": [],
-  "report_age_hours": 0.0,
+  "report_age_hours": 28.93,
   "source_exit_codes": {
     "lis_pendens": 0,
     "wills": 0,
