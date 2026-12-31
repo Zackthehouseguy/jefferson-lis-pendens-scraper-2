@@ -10,12 +10,12 @@
     "tax_delinquent": 0
   },
   "summary": {
-    "input_candidates": 323,
-    "parcel_verified": 323,
-    "parcel_live_verified": 182,
-    "parcel_cache_verified": 141,
-    "pva_owner_verified": 322,
-    "eligible_sfr": 81,
+    "input_candidates": 436,
+    "parcel_verified": 436,
+    "parcel_live_verified": 143,
+    "parcel_cache_verified": 293,
+    "pva_owner_verified": 435,
+    "eligible_sfr": 96,
     "eligible_land": 0,
     "ai_scoring_status": "LIVE"
   }
